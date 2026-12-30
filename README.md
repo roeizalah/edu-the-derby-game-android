@@ -1,59 +1,66 @@
+<a id="readme-top"></a>
 
-# 🏀 The Derby Game
+<p align="center">
+  <img src="docs/media/cover.png" alt="The Derby Game" width="100%">
+</p>
 
-![Language](https://img.shields.io/badge/Language-Kotlin-8A2BE2?style=for-the-badge&logo=kotlin)
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android)
-![Architecture](https://img.shields.io/badge/Architecture-MVC-blue?style=for-the-badge)
-![Style](https://img.shields.io/badge/Style-Pixar_Inspired-orange?style=for-the-badge)
-
-> **A high-octane Android arcade game.** Dodge defenders, grab power-ups, and fight for your spot in the location-based Hall of Fame.
-
----
-
-## 📱 Gameplay Demo
-
-See the game in action!
-
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/4e834202-1765-4345-a27c-e653dfe3761f" width="400" />
-</div>
+<p align="center">
+  <b>A native Android arcade game with tilt controls, power-ups, and a location-based Hall of Fame.</b>
+</p>
+<p align="center">
+  <a href="#showcase">Showcase</a> · <a href="#demonstration">View Demo</a>
+</p>
 
 ---
 
-## 📖 About The Project
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat&logo=googlemaps&logoColor=white" alt="Google Maps">
+</p>
 
-**The Derby Game** is a native Android application developed as a final project for the "UI Development" course.
-Unlike standard infinite runners, this game combines **physics-based sensor controls**, a **dynamic matrix engine**, and a vibrant **Pixar-like aesthetic**.
+## About The Project
 
-The project focuses on Clean Code principles, utilizing a strict separation of concerns (MVC) and advanced Android components like Fragments, Sensors, and Google Maps integration.
+The Derby Game is an Android arcade game I built for the "User Interface Development" course. You run a basketball court with the ball in your hands, get past the defenders, and collect trophies on the way.
 
----
+It is written in Kotlin in Android Studio, with a grid-based court, an MVC-style structure, and 3D cartoon characters.
 
-## ✨ Key Features
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### 🕹️ Dual-Core Navigation
-* **Tilt Mode:** Utilizes the device's **Accelerometer** via a custom `TiltDetector` with noise cancellation (debounce) for immersive, physics-based movement.
-* **Button Mode:** Classic tactile UI arrows for precision maneuvering.
+## Showcase
 
-### 🌍 Location-Based Hall of Fame
-* **Top 10 Leaderboard:** High scores are persisted locally using `SharedPreferences` & `Gson`.
-* **Map Integration:** Seamless integration with **Google Maps SDK**. Clicking a score in the list zooms directly to the location where the record was achieved.
+<p align="center">
+  <img src="docs/media/01.png" alt="Home screen with difficulty and game mode settings" width="32%">
+  <img src="docs/media/02.png" alt="Dodge defenders and grab trophies on a 5-lane court" width="32%">
+  <img src="docs/media/03.png" alt="Power-ups: bonus points, shield, extra life and speed boost" width="32%">
+  <br>
+  <img src="docs/media/04.png" alt="The referee calls the second foul" width="32%">
+  <img src="docs/media/05.png" alt="Game over screen: save the score or play again" width="32%">
+  <img src="docs/media/06.png" alt="Hall of Fame with example scores and a map" width="32%">
+</p>
 
-### 🔊 Smart Audio Engine
-* **Audio Ducking:** Implemented a thread-safe Singleton `SignalManager`. Background music automatically lowers its volume when sound effects (SFX) like collisions or power-ups are triggered.
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### ⚡ Dynamic Mechanics
-* **Power-Ups:**
-    * 🛡️ **Shield:** Grants 4 seconds of immunity.
-    * 🚀 **Speed Boost:** Increases game tempo dynamically.
-    * ❤️ **Health Pack:** Restores lost lives.
-* **Defenders:** Randomly generated enemies with unique skins and patterns.
+## Demonstration
 
----
+https://github.com/user-attachments/assets/4e834202-1765-4345-a27c-e653dfe3761f
 
-## 📂 Under The Hood
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-The project follows a modular package structure to ensure scalability and maintainability, as shown below:
+## Key Features
+
+- **Two Control Modes**: On-screen arrows, or a **Tilt Mode** that reads the accelerometer.
+- **Two Difficulty Levels**: Hard runs the game loop twice as fast as Easy.
+- **Power-Ups**: A bonus trophy worth 50 points, a 4-second shield, an extra life, and a speed boost.
+- **Hall of Fame**: Saves the top 10 scores on the device with SharedPreferences and Gson.
+- **Location on the Map**: Each score keeps the place it was set. Tap it and Google Maps zooms there.
+- **Sound and Vibration**: The music drops under sound effects, and every foul comes with a whistle and a vibration.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Structure
+
+The project follows an MVC-style structure. `model` holds the game objects, `logic` runs the rules, and the activities and fragments handle the screens.
 
 ```text
 com.example.myproject
@@ -71,104 +78,37 @@ com.example.myproject
 
 ```
 
----
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## 🚀 Getting Started
-
-Follow these steps to get a local copy up and running.
+## Getting Started
 
 ### Prerequisites
 
-* **Android Studio:** Koala/Ladybug or newer.
-* **Min SDK:** API 26 (Android 8.0).
-* **Device:** Physical Android device recommended (for accurate Sensor testing).
+- **Android Studio**: Narwhal 3 Feature Drop (2025.1.3) or newer
+- **Min SDK**: 27 (Android 8.1)
+- **Google Maps API key**: for the map in the Hall of Fame
 
-### 📥 Installation
+### Installation
 
-1. **Clone the repository**
-Open your terminal and run:
-```bash
-git clone [https://github.com/Royzalah/edu-the-derby-game-android.git]
+1. Clone the repo: `git clone https://github.com/roeizalah/edu-the-derby-game-android.git`
+2. Open the project in Android Studio and let Gradle sync.
+3. Add your key to `local.properties`: `MAPS_API_KEY=your_api_key_here`
+4. Run the app on an emulator or a phone. Tilt Mode works best on a real phone.
 
-```
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
+## Usage
 
-2. **Open in Android Studio**
-* Select `File > Open` and navigate to the cloned directory.
-* Let Gradle sync the project.
+**How to Play:**
 
+- **Start**: Choose a difficulty and a game mode, then press **TIP OFF**.
+- **Controls**: Tap the arrows, or tilt the phone left and right in Tilt Mode.
+- **Speed**: In Tilt Mode, tilt the phone forward or back to change the pace.
+- **Goal**: Avoid the defenders and collect trophies. Three fouls end the game.
+- **Hall of Fame**: Save your score with your name, then tap it to see where you set it.
 
-3. **🔑 Map Configuration (Crucial Step)**
-To enable the Google Maps feature, you need an API Key.
-* **Option A (Secure - Recommended):** Add to `local.properties`:
-```properties
-MAPS_API_KEY=your_actual_api_key_here
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-```
+## Author
 
-
-* **Option B (Quick):** Add directly to `AndroidManifest.xml`:
-```xml
-<meta-data 
-    android:name="com.google.android.geo.API_KEY" 
-    android:value="YOUR_KEY_HERE" />
-
-```
-
-
-
-
-4. **Run the App**
-Connect your device via USB or start an emulator, then press `Shift + F10`.
-
----
-
-## 🎮 How To Play
-
-### The Mission
-
-Survive on the court as long as possible! Dodge defenders, collect trophies, and keep your health up.
-
-### 🕹️ Controls
-
-| Action | Sensor Mode (Tilt) | Button Mode (Arrows) |
-| --- | --- | --- |
-| **Move Left/Right** | Tilt device Left/Right | Tap Left/Right Arrows |
-| **Speed Up** ⚡ | Tilt Forward | *(Auto)* |
-| **Slow Down** 🐢 | Tilt Backward | *(Auto)* |
-
-### 🎁 Collectibles & Hazards
-
-* 🏆 **Bonus Trophy:** Collect for **+50 Points**.
-* 🛡️ **Shield:** Grants immunity for **4 seconds**.
-* ❤️ **Heart:** Restores **1 Life**.
-* ⚡ **Speed Boost:** Hyper-speed mode!
-* 👮 **Defenders:** Avoid at all costs! **3 Fouls = Game Over**.
-
----
-
-## 🛣️ Roadmap
-
-Here's our plan for future updates:
-
-* [x] **Core Engine:** Custom `Handler` loop for smooth 60fps rendering.
-* [x] **Sensor Fusion:** Smart `TiltDetector` with noise cancellation.
-* [x] **Leaderboard:** Local Top 10 system with GPS location data.
-* [ ] **Multiplayer:** 1v1 PvP mode via Firebase Realtime Database.
-* [ ] **Skin Shop:** Unlockable characters (Pixar-style animations).
-* [ ] **Cloud Sync:** Cross-device progress synchronization.
-
----
-
-## 👨‍💻 Developed By
-
-<div align="center">
-
-**Roei zalah**
-
-🚀 *Android Developer & CS Student*
-
-
-
-
-
+**Roei Zalah** · [GitHub](https://github.com/roeizalah)

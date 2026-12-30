@@ -42,11 +42,12 @@ It is written in Kotlin in Android Studio, with a grid-based court, an MVC-style
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Demonstration
+<div align="center">
 
 https://github.com/user-attachments/assets/4e834202-1765-4345-a27c-e653dfe3761f
+</div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Key Features
 
 - **Two Control Modes**: On-screen arrows, or a **Tilt Mode** that reads the accelerometer.
